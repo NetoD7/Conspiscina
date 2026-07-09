@@ -800,7 +800,7 @@ export default function App() {
             <span className="h-1.5 w-1.5 rounded-full bg-indigo-400 animate-pulse"></span>
             Conspicina Stock Enterprise
           </span>
-          <span className="text-slate-400">Filiais Sincronizadas: Luanda, Benguela, Lubango</span>
+          <span className="text-slate-400">Filiais Sincronizadas: {stores.map(s => s.name).join(', ')}</span>
         </div>
 
         {/* User profile selection & Permission simulation dropdown */}
