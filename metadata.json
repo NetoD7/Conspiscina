@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Conspicina Stock",
+  "description": "Sistema de Gestão de Estoque Enterprise Multi-loja com módulos de Nota de Entrada/Saída, aprovações, auditoria, transferências e inteligência preditiva.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
